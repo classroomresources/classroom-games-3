@@ -1,0 +1,38 @@
+[
+ {
+  "slug": "plants-vs-zombies-fusion-story-mod",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/plants-vs-zombies-fusion-story-mod/",
+  "expected_files": 27,
+  "expected_bytes": 97310460
+ },
+ {
+  "slug": "3dash-level-editor",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/3dash-level-editor/",
+  "expected_files": 10,
+  "expected_bytes": 55722287
+ },
+ {
+  "slug": "city-smash",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/city-smash/",
+  "expected_files": 21,
+  "expected_bytes": 80834734
+ },
+ {
+  "slug": "top-speed-racing-3d",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/top-speed-racing-3d/",
+  "expected_files": 9,
+  "expected_bytes": 56295156
+ },
+ {
+  "slug": "survival-race",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/survival-race/",
+  "expected_files": 6,
+  "expected_bytes": 37020480
+ },
+ {
+  "slug": "where-the-water-flows",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/where-the-water-flows/",
+  "expected_files": 10,
+  "expected_bytes": 48277551
+ }
+]
