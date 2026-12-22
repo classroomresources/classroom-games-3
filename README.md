@@ -15,3 +15,8 @@ survival-race (224) + where-the-water-flows (203). Higher-demand skips:
 horror/gambling/obscure, known stalls/domain-locked/crawler-poor, 100MB+ totals,
 shooter/crime/simulator wrappers, slope-plus duplicate, among-us-legacy duplicate.
 Live GitHub play-test decides which 2 publish.
+
+Update 2026-12-22: 3dash-level-editor + top-speed-racing-3d play-verified
+to gameplay on GitHub and published (catalog 116). plants-vs-zombies-fusion-
+story-mod splash stall, city-smash loading 0.00%, survival-race black screen,
+where-the-water-flows loading stall - none published.
