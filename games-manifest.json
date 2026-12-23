@@ -34,5 +34,41 @@
   "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/where-the-water-flows/",
   "expected_files": 10,
   "expected_bytes": 48277551
+ },
+ {
+  "slug": "dice-a-million",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/dice-a-million/",
+  "expected_files": 11,
+  "expected_bytes": 76397530
+ },
+ {
+  "slug": "9007199254740992",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/9007199254740992/",
+  "expected_files": 18,
+  "expected_bytes": 104283
+ },
+ {
+  "slug": "flying-gorilla",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/flying-gorilla/",
+  "expected_files": 13,
+  "expected_bytes": 74771218
+ },
+ {
+  "slug": "flappy-bird-multiplayer",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/flappy-bird-multiplayer/",
+  "expected_files": 8,
+  "expected_bytes": 36967381
+ },
+ {
+  "slug": "rooftop-run",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/rooftop-run/",
+  "expected_files": 6,
+  "expected_bytes": 52649247
+ },
+ {
+  "slug": "break-it-all",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/break-it-all/",
+  "expected_files": 10,
+  "expected_bytes": 15046390
  }
 ]

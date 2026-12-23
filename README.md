@@ -20,3 +20,10 @@ Update 2026-12-22: 3dash-level-editor + top-speed-racing-3d play-verified
 to gameplay on GitHub and published (catalog 116). plants-vs-zombies-fusion-
 story-mod splash stall, city-smash loading 0.00%, survival-race black screen,
 where-the-water-flows loading stall - none published.
+
+Daily add 2026-12-23 candidates: dice-a-million (req_7d 279) +
+9007199254740992 (272) + flying-gorilla (199) + flappy-bird-multiplayer
+(193) + rooftop-run (185) + break-it-all (183). Higher-demand skips:
+horror/gambling/mature (bitlife, push-your-luck), known stalls/Ruffle/
+domain-locked, 100MB+ totals, shooter/crime/simulator wrappers, duplicates.
+Live GitHub play-test decides which 2 publish.
