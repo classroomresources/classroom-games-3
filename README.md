@@ -27,3 +27,10 @@ Daily add 2026-12-23 candidates: dice-a-million (req_7d 279) +
 horror/gambling/mature (bitlife, push-your-luck), known stalls/Ruffle/
 domain-locked, 100MB+ totals, shooter/crime/simulator wrappers, duplicates.
 Live GitHub play-test decides which 2 publish.
+
+Daily add 2026-12-24 candidates: kingdom-rush (req_7d 181) +
+meteor-60-seconds (178) + johnny-upgrade (176) + elemental-masters (174) +
+adrenaline-challenge (173) + force-race (169). Higher-demand skips:
+horror/gambling/mature, known stalls/Ruffle/domain-locked, 100MB+ totals,
+shooter/crime/simulator wrappers, duplicates. Live GitHub play-test decides
+which 2 publish.

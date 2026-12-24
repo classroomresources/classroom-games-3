@@ -70,5 +70,41 @@
   "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/break-it-all/",
   "expected_files": 10,
   "expected_bytes": 15046390
+ },
+ {
+  "slug": "kingdom-rush",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/kingdom-rush/",
+  "expected_files": 8,
+  "expected_bytes": 59964360
+ },
+ {
+  "slug": "meteor-60-seconds",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/meteor-60-seconds/",
+  "expected_files": 8,
+  "expected_bytes": 18537538
+ },
+ {
+  "slug": "johnny-upgrade",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/johnny-upgrade/",
+  "expected_files": 8,
+  "expected_bytes": 31770300
+ },
+ {
+  "slug": "elemental-masters",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/elemental-masters/",
+  "expected_files": 11,
+  "expected_bytes": 23024798
+ },
+ {
+  "slug": "adrenaline-challenge",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/adrenaline-challenge/",
+  "expected_files": 9,
+  "expected_bytes": 6954012
+ },
+ {
+  "slug": "force-race",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/force-race/",
+  "expected_files": 9,
+  "expected_bytes": 26937700
  }
 ]
